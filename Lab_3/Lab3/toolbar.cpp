@@ -32,7 +32,7 @@ HWND Toolbar::Create(HWND hWndParent) {
 	tbBitmap.hInst = GetModuleHandle(NULL);
 	tbBitmap.nID = IDB_BITMAP1;
 	SendMessage(hWndToolbar, TB_ADDBITMAP, 4, (LPARAM)&tbBitmap);
-	
+
 	ZeroMemory(tbb, sizeof(tbb));
 
 	tbb[0].iBitmap = 0;
