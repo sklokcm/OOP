@@ -36,7 +36,7 @@
     </TypeIdentifier>
   </Class>
   <Class Name="Toolbar">
-    <Position X="5.25" Y="0.5" Width="1.5" />
+    <Position X="5.5" Y="0.5" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAAAAIEAAAAAAAAAAAECAAAAAEAAAAAAgAAAIAA=</HashCode>
       <FileName>toolbar.h</FileName>
