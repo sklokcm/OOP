@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ClassDiagram MajorVersion="1" MinorVersion="1">
   <Class Name="Toolbar">
-    <Position X="5.25" Y="0.5" Width="1.5" />
+    <Position X="5.5" Y="0.5" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAAAAIEAAAAAAAAAAAECAAAAAEAAAAAAgAAAIAA=</HashCode>
       <FileName>toolbar.h</FileName>
@@ -57,14 +57,14 @@
     </TypeIdentifier>
   </Class>
   <Class Name="ShapeObserver">
-    <Position X="15.75" Y="0.5" Width="1.5" />
+    <Position X="14.5" Y="0.5" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAAAAAAGAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
       <FileName>my_editor.h</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="MyEditor">
-    <Position X="13" Y="0.5" Width="1.5" />
+    <Position X="12.25" Y="0.5" Width="1.5" />
     <TypeIdentifier>
       <HashCode>AAWJsIIAAiBABAAABBIAQAAQABCAkAQAEACkAABAgAA=</HashCode>
       <FileName>my_editor.h</FileName>
@@ -76,7 +76,7 @@
     </ShowAsAssociation>
   </Class>
   <Class Name="MyTable">
-    <Position X="15.75" Y="3.25" Width="1.5" />
+    <Position X="14.5" Y="3.25" Width="1.5" />
     <TypeIdentifier>
       <HashCode>BAAAAAEGAgIEAAAAAgIAAAAAAgAEAEAAAAAAAAAAAAA=</HashCode>
       <FileName>my_table.h</FileName>
